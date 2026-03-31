@@ -1,0 +1,13 @@
+{
+  "name": "ai-data-qa",
+  "version": "1.0.0",
+  "description": "AI训练数据全流程质检工具包——Rubric设计、Prompt评估、批量打分、报告生成",
+  "author": "填写作者信息",
+  "license": "MIT",
+  "tags": ["ai", "data-quality", "rubric", "prompt-evaluation", "chinese", "training-data", "annotation"],
+  "skills": ["ai-data-qa"],
+  "requirements": {
+    "python": ">=3.8",
+    "packages": ["openpyxl"]
+  }
+}
